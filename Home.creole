@@ -2,6 +2,3 @@ Welcome to the HendGrow.com walk-throughs wiki!
 
 This wiki will host the text version of the various walk-throughs we have created. 
 
-[[https://github.com/HendGrow/walk-throughs/wiki/IPFIRE-ON-A-RASPBERRY-PI|IPFIRE ON A RASPBERRY PI]] 
-
-
