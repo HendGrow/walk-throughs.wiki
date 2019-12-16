@@ -1,13 +1,22 @@
 --START--
+
 ____________________________________________________________________________________
+
 # IPFire on a Raspberry Pi
-_____________________________________________________________________________________
+
+____________________________________________________________________________________
 Url’s used:
+
 IPFire
+
 https://www.ipfire.org/
+
 https://www.ipfire.org/download/ipfire-2.23-core138
+
 Etcher
+
 https://www.balena.io/etcher
+
 _____________________________________________________________________________________
 Components:
 - Raspberry Pi 3
@@ -24,9 +33,13 @@ Steps:
 (Or your preferred tool)
 4) If you plan on using the HDMI output and USB Keyboard. You need to edit the uENV.txt file
 on the flashed SD Card and change it as shown below:
-SERIAL-CONSOLE=ON
-To
-SERIAL-CONSOLE=OFF
+
+_SERIAL-CONSOLE=ON_
+
+_To_
+
+_SERIAL-CONSOLE=OFF_
+
 5) Remove the SD Card from your computer and insert it into the Raspberry Pi.
 6) Connect all the components to the Raspberry Pi and power it on
 7) Follow the usual IPFire installation / configuration steps.
@@ -36,5 +49,6 @@ ________________________________________________________________________________
 https://www.hendgrow.com/ugs/HowTo-install-IPFire-on-a-Raspberry-Pi.pdf
 ## HendGrow Page with walkthrough Video  
 https://hendgrow.com/2019/12/04/ipfire-on-a-raspberry-pi/
+
 --END--
 
