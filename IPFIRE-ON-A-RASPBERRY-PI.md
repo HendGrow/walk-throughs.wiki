@@ -47,7 +47,7 @@ _SERIAL-CONSOLE=OFF_
 _____________________________________________________________________________________
 ## PDF Version 
 https://www.hendgrow.com/ugs/HowTo-install-IPFire-on-a-Raspberry-Pi.pdf
-## HendGrow Page with walk-through Video  
+## HendGrow walk-through Video  
 https://hendgrow.com/2019/12/04/ipfire-on-a-raspberry-pi/
 
 --END--
