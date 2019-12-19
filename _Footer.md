@@ -1,1 +1,1 @@
-HendGrow.com
+https://hendgrow.com/disclaimer/
