@@ -33,7 +33,7 @@ https://dd-wrt.com/
    _- # bash basic-install.sh_
 
 
-3) login you our device/s and pint its dns settings to the Pi-Hole server. Alternatively change the settings on your router to provide the Pi-Holes ip as your networks dns via DHCP. For more detail refer to the video provided by the link below or reach out to us. 
+3) login you our device/s and point its dns settings to the Pi-Hole server. Alternatively change the settings on your router to provide the Pi-Holes ip as your networks dns via DHCP. For more detail refer to the video provided by the link below or reach out to us. 
 
 HendGrow walk-through Video
 
