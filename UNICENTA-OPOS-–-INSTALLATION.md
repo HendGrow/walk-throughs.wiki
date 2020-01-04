@@ -35,7 +35,7 @@ ________________________________________________________________________________
 
 1) One you have install the MySQL server and created a user, Open the MySQL command line utility and create the database “ unicentaopos”
 
-_# CREATE DATABASE unicentaopos;_
+## _# CREATE DATABASE unicentaopos;_
 
 2) Extract the unicentaopos-4.3.2_no_installer.zip and run the “start.bat” file.
 
