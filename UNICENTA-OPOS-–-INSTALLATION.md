@@ -8,9 +8,13 @@ ________________________________________________________________________________
 Url’s used
 
 https://sourceforge.net/projects/unicentaopos/
+
 https://www.java.com/en/download/win10.jsp
+
 https://download.microsoft.com/download/0/5/6/056dcda9-d667-4e27-8001-8a0c6971d6b1/vcredist_x64.exe
+
 https://dev.mysql.com/downloads/windows/installer/5.7.html
+
 
 ____________________________________________________________________________________
 
