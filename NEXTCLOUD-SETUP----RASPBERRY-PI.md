@@ -131,7 +131,7 @@ Our inputs used in order (y | y | y | y | y)
 
 5) Finalize the setting with 
 
-_FLUSH PRIVILEGES;_
+### _FLUSH PRIVILEGES;_
 
 
 ***
