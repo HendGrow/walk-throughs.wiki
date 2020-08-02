@@ -138,4 +138,18 @@ If your login is successful. You will be presented with the screen shown below. 
 
 ![WordPress initial login ](https://hendgrow.com/gitp/wppos/WP-cpan.png)
 
+***
+### PDF Version
+
+https://www.hendgrow.com/ugs/INSTALLING-WORDPRESS-ON-UBUNTU-20.04.pdf
+
+***
+### HendGrow walk-through Video    
+
+Youtube - https://youtu.be/CyKjEgDAwuk
+
+***
+Disclaimer     https://hendgrow.com/disclaimer/
+***
+
 
