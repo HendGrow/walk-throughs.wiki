@@ -127,4 +127,4 @@ Test Wordpress is ready for initial install navigating to your servers Ip with a
 
 If you see the page click on "Continue". You should be presented with the page below. Complete the details and 
 
-![Creds input for WP install](https://hendgrow.com/gitp/wppos/creds.png)
+![Creds input for WP install](https://hendgrow.com/gitp/wppos/WP-creds.png)
