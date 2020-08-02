@@ -93,7 +93,7 @@ https://www.hendgrow.com/ugs/BUILD-AND-RUN-YOUR-OWN-MINECRAFT-SERVER.pdf
 ***
 ### HendGrow walk-through Video    
 
-https://hendgrow.com/2020/07/19/build-run-your-own-minecraft-server/
+https://hendgrow.com/2020/08/02/installing-wordpress-on-ubuntu-20-04-start-to-finish-under-10-min/
 
 ***
 Disclaimer     https://hendgrow.com/disclaimer/
