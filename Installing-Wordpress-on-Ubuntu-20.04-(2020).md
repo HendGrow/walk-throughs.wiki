@@ -87,13 +87,13 @@ login to the MariaBD server with the user root and the password you entered earl
 
 _$ mysql -u root -p_
 
-mysql>  _CREATE DATABASE wp_pos;_
+>  _CREATE DATABASE wp_pos;_
 
-mysql>  _GRANT ALL PRIVILEGES ON wp_pos.* TO 'wpposuser'@'localhost' IDENTIFIED BY 'your_DB_password_here';_
+>  _GRANT ALL PRIVILEGES ON wp_pos.* TO 'wpposuser'@'localhost' IDENTIFIED BY 'your_DB_password_here';_
 
-mysql>  _FLUSH PRIVILEGES;_
+>  _FLUSH PRIVILEGES;_
 
-mysql>  _EXIT;_
+>  _EXIT;_
 
 ## Update the Wordpress config file with Database and user information needed.
 
@@ -119,6 +119,6 @@ _$ sudo systemctl restart apache2.service_
 
 _$ sudo systemctl restart mysql.service_
 
-Test Wordpress is read for initial install navigating to your servers Ip with a web browser. you should see the following:
+Test Wordpress is ready for initial install navigating to your servers Ip with a web browser. you should see the following:
 
 ![Wordpress Initial Install web page](https://hendgrow.com/gitp/wppos/WP-install-web.png) 
