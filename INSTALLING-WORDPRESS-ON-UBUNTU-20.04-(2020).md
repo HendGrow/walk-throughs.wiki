@@ -133,3 +133,9 @@ You should be presented with the page below. Complete the details and click **"I
 Once the installation is complete login with the credentials you have just provided. 
 
 ![Wordpress Initial login picture](https://hendgrow.com/gitp/wppos/WP-login.png)
+
+If your login is successful. You will be presented with the screen shown below. Your Wordpress site is now up and running! 
+
+![WordPress initial login ](https://hendgrow.com/gitp/wppos/WP-cpan.png)
+
+
