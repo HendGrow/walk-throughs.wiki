@@ -26,7 +26,7 @@ _$ sudo apt-get install mariadb-server mariadb-client_
 
 Set the root password for the Database Server
 
-_$ sudo mysql_secure_installation
+_$ sudo mysql_secure_installation_
 
 Enter current password for root (enter for none): **(Press Enter)**
 
@@ -119,6 +119,12 @@ _$ sudo systemctl restart apache2.service_
 
 _$ sudo systemctl restart mysql.service_
 
+## Initial Wordpress Install
+
 Test Wordpress is ready for initial install navigating to your servers Ip with a web browser. you should see the following:
 
 ![Wordpress Initial Install web page](https://hendgrow.com/gitp/wppos/WP-install-web.png) 
+
+If you see the page click on "Continue". You should be presented with the page below. Complete the details and 
+
+![Creds input for WP install](https://hendgrow.com/gitp/wppos/creds.png)
