@@ -125,6 +125,11 @@ Test Wordpress is ready for initial install navigating to your servers Ip with a
 
 ![Wordpress Initial Install web page](https://hendgrow.com/gitp/wppos/WP-install-web.png) 
 
-If you see the page click on "Continue". You should be presented with the page below. Complete the details and 
+If you see the page click on **"Continue"**. 
+You should be presented with the page below. Complete the details and click **"Install WordPress"**
 
 ![Creds input for WP install](https://hendgrow.com/gitp/wppos/WP-creds.png)
+
+Once the installation is complete login with the credentials you have just provided. 
+
+![Wordpress Initial login picture](https://hendgrow.com/gitp/wppos/WP-login.png)
