@@ -87,6 +87,8 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 > _make initialize-database_
 
-3.1 If the initialization fails run **_make dropdb_** and then re run  **_make initialize-database_**. once completed successfully you should see the following. 
+3.1 If the initialization fails run **_make dropdb_** and then rerun  **_make initialize-database_**. Once completed successfully you should see the following. 
+
+![RT5 DB init](https://hendgrow.com/gitp/RT5/Make_init_db.png)
 
 
