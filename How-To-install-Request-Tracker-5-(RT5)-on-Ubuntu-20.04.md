@@ -69,7 +69,24 @@ ssh to the Ubuntu server you have provisioned. Ubuntu 20.04 was used for this wa
 
 > _make fixdeps_
 
-2.2.2 During our demo install we were promoted with the following while running the fixdeps script. 
+2.2.2 During our demo install we were promoted with the following three questions while running the fixdeps script. We opted to answer yes.
 
+![Perl Option 1](https://hendgrow.com/gitp/RT5/Perl_RT5_Opt_1.png)
+
+![Perl Option 2](https://hendgrow.com/gitp/RT5/Perl_RT5_Opt_2.png)
+
+Once the fixdeps script is complete validate all dependencies are present by running the testdeps script to confirm. You should see the below. 
+
+![All Perl Dependencies found (RT5)](https://hendgrow.com/gitp/RT5/Perl_Dep_all_found.png)
+
+2.3 Run the make install with appropriate permissions to install RT5 
+
+> _make install_
+
+3. We now need to Initialize the Database for RT5
+
+> _make initialize-database_
+
+3.1 If the initialization fails run **_make dropdb_** and then re run  **_make initialize-database_**. once completed successfully you should see the following. 
 
 
