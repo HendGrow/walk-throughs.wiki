@@ -204,4 +204,6 @@ Ubuntu Security and Server hardening - https://ubuntu.com/security
 
 This guide stops here. 
 
-There is still allot to do like configuring RT email gateway, task scheduler, full text search and general system security etc. We will save that for a future guide should there be demand. Subscribe and follow on **youtube.com/HendGrow** if you found this valuable!
+There still is allot to do like configuring an RT email gateway, task scheduler, full text search and general system security etc. That's potentially for a future guide should there be demand. 
+
+**youtube.com/HendGrow** Subscribe if you found this valuable!
