@@ -104,6 +104,14 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 ![RT5 DB User Password Change](https://hendgrow.com/gitp/RT5/rt5_db_user_pass_change.png)
 
+***
+
+**Although not covered in this guide, we recommend securing your MariaDB by running the below script**
+
+> _mysql_secure_installation_
+
+***
+
 3.1.2 Update the **RT_Config.pm** config to reflect our password change we did for the RT database user **rt_user**. 
 
 vi /opt/rt5/etc/RT_Config.pm
@@ -141,11 +149,11 @@ https://hendgrow.com/gitp/RT5/rt5.conf
 
 ![RT5_Apache2_conf_img](https://hendgrow.com/gitp/RT5/RT5_Apache2_conf.png)
 
-4.2 Edit the apache2.conf file.
-
-https://hendgrow.com/gitp/RT5/RT5_apache2.conf_add.txt
+4.2 Edit the apache2.conf file and add the information below. (link to conf file or image)
 
 > _vi /etc/apache2/apache2.conf_
+
+https://hendgrow.com/gitp/RT5/RT5_apache2.conf_add.txt
 
 4.2.1 Add the following 
 
@@ -182,6 +190,11 @@ https://hendgrow.com/gitp/RT5/RT5_apache2.conf_add.txt
 User: root   |  Password: password
 
 Your first step once logged in is to change the root password! **It is a SECURITY risk!**
+
+Although this guide does not cover server hardening and security. You should always harden your servers. 
+
+Secure your MardiaDB installtion - https://mariadb.com/kb/en/mysql_secure_installation/
+Ubuntu Security and Server hardening - https://ubuntu.com/security
 
 This guide stops here. 
 
