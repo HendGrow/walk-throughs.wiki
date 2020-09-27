@@ -108,7 +108,7 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 ***
 
-**Although not covered in this guide, we recommend securing your MariaDB by running the below script. Our [wiki](https://github.com/HendGrow/walk-throughs/wiki/How-To-Install-&-Secure-MariaDB-On-Ubuntu-Desktop-20.04) page on the topic**
+**Although not covered in this guide, we recommend securing your MariaDB by running the below script. Our [wiki](https://github.com/HendGrow/walk-throughs/wiki/How-To-Secure-&-Install-MariaDB-On-Ubuntu-Desktop-20.04) page on the topic**
 
 > _sudo mysql_secure_installation_
 
