@@ -196,7 +196,7 @@ This guide does not cover server / application hardening and security as it is a
 
 Some useful links:
 
-Secure your MardiaDB installation - https://mariadb.com/kb/en/mysql_secure_installation/
+Secure your MariaDB installation - https://mariadb.com/kb/en/mysql_secure_installation/
 
 Apache2 Security Tips - https://httpd.apache.org/docs/2.4/misc/security_tips.html
 
