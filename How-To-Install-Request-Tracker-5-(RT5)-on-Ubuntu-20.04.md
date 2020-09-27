@@ -25,7 +25,7 @@ ssh to the Ubuntu server you have provisioned. Ubuntu 20.04 was used for this wa
 
 1.3 Installing some Perl modules
 
-> _/usr/bin/perl -MCPAN -e shell_
+> _sudo /usr/bin/perl -MCPAN -e shell_
 
 1.3.1 When prompted with the below, input **yes** then **q** to quit. 
 
@@ -33,19 +33,19 @@ ssh to the Ubuntu server you have provisioned. Ubuntu 20.04 was used for this wa
 
 1.3.2 Installing the required Perl modules 
 
-> cpan install Parallel::Perforce
+> sudo cpan install Parallel::Perforce
 
-> cpan install HTML::FormatText
+> csudo pan install HTML::FormatText
 
-> cpan install HTML::TreeBuilder
+> sudo cpan install HTML::TreeBuilder
 
-> cpan install HTML::FormatText::WithLinks
+> sudo cpan install HTML::FormatText::WithLinks
 
-> cpan install HTML::FormatText::WithLinks::AndTables
+> sudo cpan install HTML::FormatText::WithLinks::AndTables
 
-> cpan install DBD::mysql
+> sudo cpan install DBD::mysql
 
-> cpan install LWP::Protocol::https
+> sudo cpan install LWP::Protocol::https
 
 
 ***
@@ -62,15 +62,15 @@ ssh to the Ubuntu server you have provisioned. Ubuntu 20.04 was used for this wa
 
 > _cd /tmp/rt-5.0.0/_
 
-> _./configure_
+> _sudo ./configure_
 
 2.2 Ensure the required Perl and system libraries are installed with the command below. 
 
-> _make testdeps_
+> _sudo make testdeps_
 
 2.2.1 If the script reports any missing dependencies run the fixdeps command.
 
-> _make fixdeps_
+> _sudo make fixdeps_
 
 2.2.2 During our demo install we were promoted with the following three questions while running the fixdeps script. We opted to answer yes.
 
@@ -84,11 +84,11 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 2.3 Run the make install with appropriate permissions to install RT5 
 
-> _make install_
+> _sudo make install_
 
 3.  Initialize the Database for RT5
 
-> _make initialize-database_
+> _sudo make initialize-database_
 
 3.1 If the initialization fails run **_make dropdb_** and then rerun  **_make initialize-database_**. Once completed successfully you should see the following. 
 
@@ -96,9 +96,11 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 3.1.1 Change the default password for the RT database user. (We recommend for production systems to also change the user.)
 
-> _mysql -u root -p_
+> _sudo mysql -u root -p_
 
 > _ALTER USER 'rt_user'@'localhost' IDENTIFIED BY 'your_new_rt_pass';_
+
+> _commit;_
 
 > _quit;_
 
@@ -108,13 +110,13 @@ Once the fixdeps script is complete validate all dependencies are present by run
 
 **Although not covered in this guide, we recommend securing your MariaDB by running the below script**
 
-> _mysql_secure_installation_
+> _sudo mysql_secure_installation_
 
 ***
 
 3.1.2 Update the **RT_Config.pm** config to reflect our password change we did for the RT database user **rt_user**. 
 
-vi /opt/rt5/etc/RT_Config.pm
+> _sudo vi /opt/rt5/etc/RT_Config.pm_
 
 Edit the section as shown below: 
 
@@ -128,7 +130,7 @@ Updated Config - RT5 database user
 
 3.2 Confirm we have a working RT instance running with the standalone rt-server. 
 
-> _/opt/rt5/sbin/rt-server --port 8080_
+> _sudo /opt/rt5/sbin/rt-server --port 8080_
 
 3.2.1 Open your web browser and navigate to your servers ip or FQDN and port 8080. For our demo server it is **http://135.181.98.216:8080/**. You should see the login page.
 
@@ -151,7 +153,7 @@ https://hendgrow.com/gitp/RT5/rt5.conf
 
 4.2 Edit the apache2.conf file and add the information below. (link to conf file or image)
 
-> _vi /etc/apache2/apache2.conf_
+> _sudo vi /etc/apache2/apache2.conf_
 
 https://hendgrow.com/gitp/RT5/RT5_apache2.conf_add.txt
 
