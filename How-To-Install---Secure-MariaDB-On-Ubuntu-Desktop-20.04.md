@@ -45,3 +45,7 @@ Enter your password.
 > _quit;_
 
 ![quit;](https://hendgrow.com/gitp/MariaDB/Quit.png)
+
+3. Create user to access DB other than root. 
+
+`_GRANT ALL PRIVILEGES ON *.* TO 'sqladmin'@'localhost' IDENTIFIED BY 'password_here';_`
