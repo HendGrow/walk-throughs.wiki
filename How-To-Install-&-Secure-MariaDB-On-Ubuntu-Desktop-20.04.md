@@ -1,4 +1,4 @@
-Follow this guide to install and MariaDB on Ubuntu desktop 20.04. 
+Follow this guide to install and start securing MariaDB on Ubuntu desktop 20.04.  
 
 1. Update Ubuntu 20.04 and install MariaDB Server. 
 
@@ -50,4 +50,15 @@ Create user to access DB other than root.
 
 ![quit;](https://hendgrow.com/gitp/MariaDB/Quit.png)
 
+***
+
 End
+
+***
+You should always harden your servers.
+
+Some useful links:
+
+Secure your MardiaDB installation -  https://mariadb.com/kb/en/securing-mariadb/
+
+Ubuntu Security and Server hardening - https://ubuntu.com/security
