@@ -23,7 +23,7 @@ The Next prompt will ask if you want to remove anonymous users. Input Y
 
 ![anaon_remove_users](https://hendgrow.com/gitp/MariaDB/Anaon_maridadb.png)
 
-Prompted will request input to disallow remote root login. Input Y
+Prompt will request input to disallow remote root login. Input Y
 
 ![](https://hendgrow.com/gitp/MariaDB/root_remote_login.png)
 
@@ -39,7 +39,7 @@ Login to the MariaDB server and confirm its running.
 
 > _sudo mariadb_
 
-Enter your password. 
+Enter the password you decided on for root during the first prompt. 
 
 ![Login MariaDB](https://hendgrow.com/gitp/MariaDB/TestMariadb.png)
 
